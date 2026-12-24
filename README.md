@@ -4,7 +4,7 @@ A modern, responsive personal portfolio website showcasing my profile, technical
 
 ## 🌐 Live Demo
 
-[View My Portfolio](YOUR_RENDER_LIVE_URL)
+https://digital-portfolio-rjr3.onrender.com
 
 ## 👩‍💻 About Me
 
